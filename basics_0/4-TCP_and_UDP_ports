@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# This script displays listening TCP and UDP ports with their associated PIDs and program names
+
+netstat -lp
